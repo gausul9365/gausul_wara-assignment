@@ -1,0 +1,16 @@
+Q1 Output:
+Nodes at distance 2:
+3 7 15
+
+-----------------------------------
+
+Q2 Output:
+Bitcoin price in INR: 7823123
+In words:
+Seventy Eight Lakh Twenty Three Thousand One Hundred Twenty Three
+
+-----------------------------------
+
+Q3 Output:
+Orchard sizes:
+5 3
